@@ -1,4 +1,4 @@
-# Python Scoring Rubric
+# Project Scoring Rubric
 
 Here is our suggested rubric for scoring on projects created with Python. Elements can be added or removed where necessary.
 
