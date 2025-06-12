@@ -13,6 +13,8 @@ Here is our rubric for scoring Python 2025 projects!
 | Elements | Included none of the following elements: <ul><li>Custom model selection</li><li>Random function</li><li>Variables</li><li>Integers</li><li>Input/Output</li><li>Print</li><li>While loops</li><li>If/Else statements</li> | Included some of the following elements: <ul><li>Custom model selection</li><li>Random function</li><li>Variables</li><li>Integers</li><li>Input/Output</li><li>Print</li><li>While loops</li><li>If/Else statements</li> | Included most of the following elements: <ul><li>Custom model selection</li><li>Random function</li><li>Variables</li><li>Integers</li><li>Input/Output</li><li>Print</li><li>While loops</li><li>If/Else statements</li> |
 | Presentation | No clear explanation provided. | Presentation is mostly understandable, but missing crucial details that require further clarification. | Provides a clear and thorough explanation of the project such that no additional questions are required. |
 | Video Score | Video is irrelevant due to not using ComfyUI or plagiarized without attribution from other sources. | 10 second or shorter video that uses images generated from ComfyUI but is lacking sound, storytelling, or other means that makes a compelling video beyond a tech showcase. | 10 second or less video using ComfyUI generated images that is coherent and entertaining. |
+| ComfyUI Workflow | Unchanged default workflow. | Modifications to default workflow. | Exceptional customization to default ComfyUI workflow for the purposes of the participant's project. |
+
 
 Additional scoring rubric for group efforts:
 
