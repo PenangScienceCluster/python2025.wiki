@@ -1,6 +1,6 @@
 # Project Scoring Rubric
 
-Here is our suggested rubric for scoring on projects created with Python. Elements can be added or removed where necessary.
+Here is our rubric for scoring Python 2025 projects!
 
 |  | Poor (1) | Average (2) | Good (3) |
 | :-- | :-- | :-- | :-- |
