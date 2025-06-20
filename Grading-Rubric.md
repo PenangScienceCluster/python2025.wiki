@@ -2,6 +2,8 @@
 
 Here is our rubric for scoring Python 2025 projects!
 
+Do note that for every day late in submission of projects, 1 point will be deducted from the team's total score. The final submission date without penalties is on 20250620 at 23:59 hrs.
+
 |  | Poor (1) | Average (2) | Good (3) |
 | :-- | :-- | :-- | :-- |
 | Hosting | Program not hosted anywhere. | Program not hosted on an accessible git server. Git commands unavailable for downloading project. | Project properly hosted on a publicly accessible git server. `git clone <url>` function pulls in a complete project. |
